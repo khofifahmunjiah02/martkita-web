@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MartKita__ | Warung Sembako Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+    .bg-martkita { background-color: #4A6D41; }
+    .text-martkita { color: #4A6D41; }
+    .bg-accent { background-color: #E9B824; }
+    
+    .img-container {
+        width: 100%;
+        height: 180px;
+        overflow: hidden;
+        border-radius: 1rem;
+    }
+    .img-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Menghilangkan navigasi desktop di mobile agar tidak berantakan */
+    @media (max-width: 768px) {
+        body { 
+            padding-bottom: 90px !important; 
+        }
+    }
+
+    html {
+    scroll-behavior: smooth;
+}
+</style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+<nav class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+        <img src="logomartkita.png" alt="MartKita Logo" class="h-8 md:h-10">
+        
+        <div class="nav-desktop hidden md:flex space-x-8 font-semibold text-gray-600">
+            <a href="#" class="hover:text-martkita">Home</a>
+            <a href="#sembako" class="hover:text-martkita">Sembako</a>
+            <a href="#katalog" class="hover:text-martkita">Katalog Cuci</a>
+            <a href="#promo" class="hover:text-martkita text-red-600">Promo Ramadan</a>
+        </div>
+
+        <div class="flex items-center space-x-3">
+            <a href="https://wa.me/62895347225193" class="bg-martkita text-white px-4 py-2 rounded-full text-[10px] md:text-xs font-bold flex items-center shadow-md">
+                <i class="fab fa-whatsapp mr-1"></i> Chat Admin
+            </a>
+            
+            <button id="hamburger" class="md:hidden text-gray-600 focus:outline-none p-1">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </div>
+
+    <div id="mobile-nav" class="hidden md:hidden transition-all duration-500 ease-in-out bg-white border-t border-gray-100 px-6 py-6 flex flex-col space-y-5 shadow-xl transition-all duration-300">
+        <a href="#" class="text-gray-700 font-bold hover:text-martkita text-lg">Home</a>
+        <a href="#sembako" class="text-gray-700 font-bold hover:text-martkita text-lg border-t pt-4">Sembako Eceran</a>
+        <a href="#katalog" class="text-gray-700 font-bold hover:text-martkita text-lg border-t pt-4">Katalog Cuci</a>
+        <a href="#promo" class="text-red-600 font-extrabold text-lg border-t pt-4 italic">🔥 Promo Ramadan</a>
+    </div>
+</nav>
+    <section class="bg-[#F3F7F2] py-12 md:py-20">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-gray-800 leading-tight mb-4">
+                    Belanja Dekat, <span class="text-martkita">Hati Tenang</span>
+                </h1>
+                <p class="text-gray-600 text-lg mb-8">Bantu kamu penuhi kebutuhan pokok tanpa harus keluar rumah. Siap antar sampai pintu!</p>
+                <div class="flex space-x-4">
+                    <a href="#sembako" class="bg-martkita text-white px-8 py-3 rounded-lg font-bold shadow-lg hover:bg-green-800 transition">Lihat Produk</a>
+                    <div class="flex items-center text-gray-500 text-sm">
+                        <i class="fas fa-truck mr-2"></i> Free Ongkir Radius 1km
+                    </div>
+                </div>
+            </div>
+        <div class="md:w-1/2 relative group">
+        <div class="rounded-3xl shadow-2xl overflow-hidden border-4 border-white transition-transform duration-300 group-hover:scale-105">
+
+        <img src="warung1.jpg" alt="Foto Warung" 
+             alt="Belanjaan Sembako MartKita" 
+             class="w-full h-[400px] object-cover">
+
+    </div>
+
+    <div class="absolute -bottom-8 -right-8 w-40 h-40 bg-accent rounded-full -z-10 opacity-60 blur-2xl"></div>
+
+    <div class="absolute -top-10 -left-10 w-24 h-24 bg-martkita rounded-full -z-10 opacity-30 blur-xl"></div>
+</div>
+        </div>
+    </section>
+
+    <section id="sembako" class="py-16 container mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-800">Sembako Eceran Harian</h2>
+            <p class="text-gray-500 mt-2">Kualitas premium, bisa beli sesuai kebutuhan (Per Kg / Per Sachet)</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+            
+            <div class="bg-white p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                <div class="img-container mb-4">
+                    <img src="beras.jpeg" alt="Foto Beras MartKita"> </div>
+                <h3 class="font-bold text-gray-800">Beras</h3>
+                <p class="text-martkita font-bold mt-1 text-sm">Mulai Rp 14.000 /kg</p>
+                <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Beras%20Premium" 
+                   class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                   <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                </a>
+            </div>
+
+            <div class="bg-white p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                <div class="img-container mb-4">
+                    <img src="minyakcurah.jpeg" alt="Foto Minyak MartKita"> </div>
+                <h3 class="font-bold text-gray-800">Minyak Goreng</h3>
+                <p class="text-martkita font-bold mt-1 text-sm">Eceran 1/4 Rp 6.000</p>
+                <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Minyak%20Goreng" 
+                   class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                   <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                </a>
+            </div>
+
+            <div class="bg-white p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                <div class="img-container mb-4">
+                    <img src="indonieeceran.jpeg" alt="Foto Mie MartKita"> </div>
+                <h3 class="font-bold text-gray-800">Mie Instan</h3>
+                <p class="text-martkita font-bold mt-1 text-sm">Indomie Rp 3.500/pcs</p>
+                <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Mie%20Instan" 
+                   class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                   <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                </a>
+            </div>
+
+            <div class="bg-white p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                <div class="img-container mb-4">
+                    <img src="gulapasir.jpeg" alt="Foto Gula MartKita"> </div>
+                <h3 class="font-bold text-gray-800">Gula Pasir</h3>
+                <p class="text-martkita font-bold mt-1 text-sm">Eceran 1/4 kg Rp 5.500</p>
+                <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Gula%20Pasir" 
+                   class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                   <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                </a>
+            </div>
+
+                        <div class="bg-white p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                <div class="img-container mb-4">
+                    <img src="kapaapi.jpg" alt="Foto Gula MartKita"> </div>
+                <h3 class="font-bold text-gray-800">Kopi Kapal Api</h3>
+                <p class="text-martkita font-bold mt-1 text-sm">Eceran Rp 2.000/pcs</p>
+                <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Gula%20Pasir" 
+                   class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                   <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                </a>
+            </div>
+
+            <div class="bg-white p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                <div class="img-container mb-4">
+                    <img src="kopigoodday.jpg" alt="Foto Gula MartKita"> </div>
+                <h3 class="font-bold text-gray-800">Kopi Good Day</h3>
+                <p class="text-martkita font-bold mt-1 text-sm">Eceran Rp 2.000/pcs</p>
+                <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Gula%20Pasir" 
+                   class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                   <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                </a>
+            </div>
+
+            <div class="bg-white p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                <div class="img-container mb-4">
+                    <img src="susufrisianflag.jpg" alt="Foto Gula MartKita"> </div>
+                <h3 class="font-bold text-gray-800">Susus Frisian Flag</h3>
+                <p class="text-martkita font-bold mt-1 text-sm">Eceran Rp 2.000/pcs</p>
+                <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Gula%20Pasir" 
+                   class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                   <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                </a>
+            </div>
+
+            <div class="bg-white p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                <div class="img-container mb-4">
+                    <img src="tepung2.jpg" alt="Foto Gula MartKita"> </div>
+                <h3 class="font-bold text-gray-800">Tepung Terigu</h3>
+                <p class="text-martkita font-bold mt-1 text-sm">Eceran 1/4 kg Rp 3.000/pcs </p>
+                <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Gula%20Pasir" 
+                   class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                   <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="katalog" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-gray-800">Katalog Kebersihan</h2>
+                <p class="text-gray-500 mt-2">Lengkap dari sabun mandi hingga pewangi baju eceran.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                
+                <div class="bg-gray-50 p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                    <div class="img-container mb-4 bg-white">
+                        <img src="mamalemon.jpg" alt="Sabun Cuci Piring MartKita"> </div>
+                    <h3 class="font-bold text-gray-800 text-sm md:text-base">Sabun Cuci Piring</h3>
+                    <p class="text-martkita font-bold mt-1 text-xs">Sachet Rp 2.000</p>
+                    <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Sabun%20Cuci%20Piring" 
+                       class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                       <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                    </a>
+                </div>
+
+                <div class="bg-gray-50 p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                    <div class="img-container mb-4 bg-white">
+                        <img src="sabun batang.jpg" alt="Sabun Mandi MartKita"> </div>
+                    <h3 class="font-bold text-gray-800 text-sm md:text-base">Sabun Mandi Batang</h3>
+                    <p class="text-martkita font-bold mt-1 text-xs">Eceran Rp 4.000/pcs</p>
+                    <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Sabun%20Mandi%20Batang" 
+                       class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                       <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                    </a>
+                </div>
+
+                <div class="bg-gray-50 p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                    <div class="img-container mb-4 bg-white">
+                        <img src="sampo.jpg" alt="Sampo Renceng MartKita"> </div>
+                    <h3 class="font-bold text-gray-800 text-sm md:text-base">Sampo</h3>
+                    <p class="text-martkita font-bold mt-1 text-xs">Eceran Rp 1.000/pcs</p>
+                    <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Sampo%20Renceng" 
+                       class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                       <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                    </a>
+                </div>
+
+                <div class="bg-gray-50 p-4 rounded-2xl shadow-sm border hover:shadow-md transition">
+                    <div class="img-container mb-4 bg-white">
+                        <img src="pewangi.jpg" alt="Pewangi Baju MartKita"> </div>
+                    <h3 class="font-bold text-gray-800 text-sm md:text-base">Pewangi Baju</h3>
+                    <p class="text-martkita font-bold mt-1 text-xs">Eceran Rp 500/pcst</p>
+                    <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%2C%20saya%20mau%20tanya%20stok%20Pewangi%20Baju" 
+                       class="mt-4 block text-xs bg-green-50 text-green-700 font-bold border border-green-200 px-3 py-2 rounded-full hover:bg-green-600 hover:text-white transition">
+                       <i class="fab fa-whatsapp mr-1"></i> Tanya Stok
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+<section id="promo" data-aos="fade-up" class="container mx-auto px-4 mb-16">
+    <div class="bg-[#2D4A22] rounded-3xl p-6 flex flex-col md:flex-row items-center gap-6 shadow-xl border-4 border-[#E9B824]">
+        <div class="md:w-1/2">
+            <img src="poster ramadan_martkita.png" alt="Promo Ramadan MartKita" class="rounded-2xl shadow-lg w-full">
+        </div>
+        
+        <div class="md:w-1/2 text-white text-center md:text-left">
+            <h2 class="text-3xl font-bold text-[#E9B824] mb-2">BUNDLE SET RAMADAN</h2>
+            <p class="text-xl mb-4 font-semibold">Cuma Rp 62.900</p>
+            <ul class="text-sm space-y-2 mb-6 opacity-90">
+                <li>✅ Beras 1kg</li>
+                <li>✅ Minyak Kita 1L</li>
+                <li>✅ Gulaku Tebu 1kg</li>
+                <li>✅ Frisian Flag Kental Manis</li>
+            </ul>
+            <a href="https://wa.me/62895347225193?text=Halo%20MartKita%20saya%20mau%20pesan%20Bundle%20Set%20Ramadan" 
+               class="bg-[#E9B824] text-[#2D4A22] px-8 py-3 rounded-full font-bold inline-block hover:scale-105 transition">
+               Pesan Sekarang!
+            </a>
+        </div>
+    </div>
+</section>
+
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-4 grid md:grid-cols-3 gap-8 text-sm">
+            <div>
+                <img src="logomartkita.png" class="h-8 mb-4 brightness-0 invert" alt="Logo">
+                <p class="text-gray-400">MartKita__ Memberdayakan ekonomi keluarga melalui teknologi digital.</p>
+            </div>
+            <div>
+            <h4 class="font-bold mb-4 text-white">Navigasi</h4>
+            <ul class="text-gray-400 space-y-2">
+            <li><a href="https://wa.me/62895347225193?text=Halo%20MartKita%2C%20saya%20mau%20tanya%20cara%20pesan%20sembako" class="hover:text-accent transition">Cara Pesan</a></li>
+            <li><a href="#sembako" class="hover:text-accent transition">Daftar Harga</a></li>     
+            <li><a href="#promo" class="hover:text-red-400 font-bold transition">Promo Ramadan</a></li>
+            <li><a href="https://www.google.com/maps/place/MartKita__/@-6.9209347,107.5424813,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e57ecba6fdb7:0x9e41e6924743d88c!8m2!3d-6.92094!4d107.5450562!16s%2Fg%2F11z1rmb9jp?entry=ttu&g_ep=EgoyMDI2MDMwNC4xIKXMDSoASAFQAw%3D%3D" target="_blank" class="hover:text-accent transition">Lokasi Warung</a></li>
+        </ul>
+            </div>
+        <div>
+        <h4 class="font-bold mb-4 text-white">Kontak</h4>
+        <p class="mb-2">
+        <a href="https://www.google.com/maps/place/MartKita__/@-6.9209347,107.5424813,17z/data=!3m1!4b1!4m6!3m5!1s0x2e68e57ecba6fdb7:0x9e41e6924743d88c!8m2!3d-6.92094!4d107.5450562!16s%2Fg%2F11z1rmb9jp?entry=ttu&g_ep=EgoyMDI2MDMwNC4xIKXMDSoASAFQAw%3D%3D" 
+           target="_blank" 
+           class="text-gray-400 hover:text-blue-400 transition flex items-start gap-2">
+            <i class="fas fa-map-marker-alt mt-1"></i>
+            <span>Blok Mancong RT02/01 Kel. Melong Kec. Cimahi Selatan</span>
+        </a>
+        </p>
+        <p>
+        <a href="https://wa.me/62895347225193?text=Halo%20MartKita__%20saya%20mau%20tanya%20stok%20sembako" 
+           target="_blank" 
+           class="text-gray-400 hover:text-green-400 transition flex items-center gap-2">
+            <i class="fab fa-whatsapp"></i>
+            <span>0895-3472-25193</span>
+        </a>
+        </p>
+        </div>          
+        </div>
+
+        <div class="container mx-auto px-4 mt-10 pt-6 border-t border-gray-700 text-center mb-10 md:mb-0">
+        <p class="text-gray-500 text-[10px] md:text-xs tracking-widest uppercase">
+            © 2026 MartKita__. All Rights Reserved.
+            <br class="md:hidden"> 
+            Developed by <span class="text-martkita font-bold">Khofifah Munjiah</span>
+        </p>
+    </div>
+    </footer>
+
+    <div class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 px-6 py-3 flex justify-between items-center z-[100] shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
+    <a href="#" class="flex flex-col items-center text-martkita">
+        <i class="fas fa-home text-lg"></i>
+        <span class="text-[10px] mt-1 font-bold">Home</span>
+    </a>
+    <a href="#sembako" class="flex flex-col items-center text-gray-400">
+        <i class="fas fa-shopping-basket text-lg"></i>
+        <span class="text-[10px] mt-1">Sembako</span>
+    </a>
+    <a href="#katalog" class="flex flex-col items-center text-gray-400">
+        <i class="fas fa-soap text-lg"></i>
+        <span class="text-[10px] mt-1">Cuci</span>
+    </a>
+    <a href="#promo" class="flex flex-col items-center text-gray-400 relative">
+        <i class="fas fa-tags text-lg text-yellow-500"></i>
+        <span class="text-[10px] mt-1 font-bold text-yellow-600">Promo</span>
+        <span class="absolute -top-1 -right-1 flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-red-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-red-500"></span>
+        </span>
+    </a>
+</div>
+
+
+<script>
+    const btn = document.getElementById('hamburger');
+    const menu = document.getElementById('mobile-nav');
+
+    btn.addEventListener('click', () => {
+        // Logika toggle untuk memunculkan/menyembunyikan menu
+        menu.classList.toggle('hidden');
+    });
+
+    // Menutup menu otomatis jika user mengklik salah satu menu link
+    const menuLinks = menu.querySelectorAll('a');
+    menuLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            menu.classList.add('hidden');
+        });
+    });
+</script>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1000, // Durasi animasi (1 detik)
+    once: true,     // Animasi hanya berjalan sekali saat di-scroll
+  });
+</script>
+</body>
+</html>
